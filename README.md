@@ -1,7 +1,7 @@
 # Motorized 3D scanner with ESP32 and smartphone (photogrammetry)
 
 > 📖 **Full article with step-by-step explanations (in Italian):**
-> **[Scanner 3D motorizzato con ESP32 - www.emgi.it]({{URL_EMGI}})**
+> **[Scanner 3D motorizzato con ESP32 - www.emgi.it](https://www.emgi.it/2026/12/27/scanner-3d-motorizzato-esp32-smartphone/)**
 >
 > More electronics, Arduino, ESP32, Home Assistant and 3D printing projects at **[www.emgi.it](https://www.emgi.it)**
 
