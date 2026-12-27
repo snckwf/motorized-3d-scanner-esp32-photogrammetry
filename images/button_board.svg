@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1370" viewBox="0 0 1720 1370" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1720" height="1370" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="23" fill="#1c2329" text-anchor="start" font-weight="bold" >3D scanner — button board and buzzer detail</text>
+<text x="30.0" y="66.0" font-size="13.5" fill="#444" text-anchor="start" font-weight="normal" >Perfboard, 2.54 pitch, 20 x 32 mm: it holds SW1, Q1, R1 and R2. D1 is soldered straight onto the buzzer pins. A and B are to scale.</text>
+<text x="300.0" y="112.0" font-size="19" fill="#1f3a6e" text-anchor="middle" font-weight="bold" >A. Component side</text>
+<text x="300.0" y="134.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >as seen from the front, with the panel removed</text>
+<rect x="130.0" y="198.0" width="340.0" height="544.0" rx="4" fill="#e9dcb8" stroke="#8a6d3b" stroke-width="2" />
+<circle cx="148.9" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="148.9" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="192.1" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="235.2" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="278.4" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="321.6" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="364.8" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="407.9" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="451.1" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="300.0" cy="674.0" r="24.65" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<circle cx="300.0" cy="266.0" r="24.65" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<rect x="198.0" y="368.0" width="204.0" height="204.0" rx="6" fill="#3b4149" stroke="#111" stroke-width="2" />
+<circle cx="300.0" cy="470.0" r="57.8" fill="#6b737d" stroke="#111" stroke-width="1.6"/>
+<text x="300.0" y="476.0" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold" >SW1</text>
+<polyline points="148.9,599.5 321.6,599.5" fill="none" stroke="#888" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="181.7" y="580.0" width="107.1" height="39.1" rx="7" fill="#e9cf96" stroke="#7a5a20" stroke-width="1.6" />
+<rect x="199.9" y="580.0" width="6.0" height="39.1" rx="0" fill="#6b3a1a" stroke="none" stroke-width="0" />
+<rect x="219.2" y="580.0" width="6.0" height="39.1" rx="0" fill="#111" stroke="none" stroke-width="0" />
+<rect x="238.4" y="580.0" width="6.0" height="39.1" rx="0" fill="#d22" stroke="none" stroke-width="0" />
+<rect x="268.4" y="580.0" width="6.0" height="39.1" rx="0" fill="#c9a227" stroke="none" stroke-width="0" />
+<polyline points="451.1,383.6 451.1,556.4" fill="none" stroke="#888" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="431.6" y="416.4" width="39.1" height="107.1" rx="7" fill="#e9cf96" stroke="#7a5a20" stroke-width="1.6" />
+<rect x="431.6" y="434.7" width="39.1" height="6.0" rx="0" fill="#6b3a1a" stroke="none" stroke-width="0" />
+<rect x="431.6" y="453.9" width="39.1" height="6.0" rx="0" fill="#111" stroke="none" stroke-width="0" />
+<rect x="431.6" y="473.2" width="39.1" height="6.0" rx="0" fill="#ff8c00" stroke="none" stroke-width="0" />
+<rect x="431.6" y="503.2" width="39.1" height="6.0" rx="0" fill="#c9a227" stroke="none" stroke-width="0" />
+<polyline points="364.8,599.5 382.0,633.2" fill="none" stroke="#888" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="407.9,599.5 407.9,633.2" fill="none" stroke="#888" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="451.1,599.5 433.9,633.2" fill="none" stroke="#888" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="369.7" y="633.2" width="76.5" height="78.2" rx="3" fill="#23272c" stroke="#000" stroke-width="1.6" />
+<text x="407.9" y="679.1" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold" >Q1</text>
+<text x="407.9" y="701.2" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="normal" >BC337</text>
+<polyline points="148.9,426.8 192.1,426.8" fill="none" stroke="#00a5b5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="148.9,556.4 148.9,599.5" fill="none" stroke="#e83e9c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="321.6,599.5 364.8,642.7 407.9,599.5 451.1,556.4" fill="none" stroke="#5b3fb5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="451.1,340.5 451.1,383.6 451.1,470.0 407.9,513.2 364.8,556.4 364.8,599.5" fill="none" stroke="#111111" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="451.1,599.5 451.1,642.7" fill="none" stroke="#b9a98a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="192.1" cy="426.8" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="192.1" cy="513.2" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="407.9" cy="426.8" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="407.9" cy="513.2" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="148.9" cy="556.4" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="148.9" cy="426.8" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="451.1" cy="340.5" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<circle cx="451.1" cy="642.7" r="10.2" fill="#c0c5cc" stroke="#444" stroke-width="1.4"/>
+<text x="300.0" y="768.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >Dashed = wire bridges on the other side</text>
+<polyline points="148.9,426.8 118.0,426.8" fill="none" stroke="#666" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="112.0" y="431.8" font-size="14" fill="#1c2329" text-anchor="end" font-weight="bold" >D19</text>
+<polyline points="148.9,556.4 118.0,556.4" fill="none" stroke="#666" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="112.0" y="561.4" font-size="14" fill="#1c2329" text-anchor="end" font-weight="bold" >D23</text>
+<polyline points="451.1,340.5 482.0,340.5" fill="none" stroke="#666" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="488.0" y="345.5" font-size="14" fill="#1c2329" text-anchor="start" font-weight="bold" >GND</text>
+<polyline points="451.1,642.7 482.0,642.7" fill="none" stroke="#666" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="488.0" y="647.7" font-size="14" fill="#1c2329" text-anchor="start" font-weight="bold" >to buzzer −</text>
+<text x="488.0" y="475.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="normal" >R2 10 kΩ</text>
+<polyline points="473.4,470.0 482.0,470.0" fill="none" stroke="#666" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="112.0" y="604.5" font-size="14" fill="#1c2329" text-anchor="end" font-weight="normal" >R1 1 kΩ</text>
+<polyline points="118.0,599.5 140.2,599.5" fill="none" stroke="#666" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="1080.0" y="112.0" font-size="19" fill="#1f3a6e" text-anchor="middle" font-weight="bold" >B. Solder side, with the wires</text>
+<text x="1080.0" y="134.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >as seen from behind the panel: the board is mirrored compared with A</text>
+<rect x="1030.0" y="198.0" width="340.0" height="544.0" rx="4" fill="#d9b98a" stroke="#8a6d3b" stroke-width="2" />
+<circle cx="1351.1" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1351.1" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1308.0" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1264.8" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1221.6" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1178.4" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1135.2" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1092.0" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="254.1" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="297.3" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="340.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="383.6" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="426.8" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="470.0" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="513.2" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="556.4" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="599.5" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="642.7" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1048.9" cy="685.9" r="9.350000000000001" fill="#fff" stroke="#a98a55" stroke-width="1.2"/>
+<circle cx="1200.0" cy="674.0" r="24.65" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<circle cx="1200.0" cy="674.0" r="42.5" fill="none" stroke="#444" stroke-width="1.4"/>
+<circle cx="1200.0" cy="266.0" r="24.65" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<circle cx="1200.0" cy="266.0" r="42.5" fill="none" stroke="#444" stroke-width="1.4"/>
+<polyline points="1351.1,426.8 1308.0,426.8" fill="none" stroke="#00a5b5" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1351.1,556.4 1351.1,599.5" fill="none" stroke="#e83e9c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1178.4,599.5 1135.2,642.7 1092.0,599.5 1048.9,556.4" fill="none" stroke="#5b3fb5" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1048.9,340.5 1048.9,383.6 1048.9,470.0 1092.0,513.2 1135.2,556.4 1135.2,599.5" fill="none" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1048.9,599.5 1048.9,642.7" fill="none" stroke="#b9a98a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1308.0" cy="426.8" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1308.0" cy="513.2" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1092.0" cy="426.8" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1092.0" cy="513.2" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1351.1" cy="599.5" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1178.4" cy="599.5" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1048.9" cy="383.6" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1048.9" cy="556.4" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1135.2" cy="599.5" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1092.0" cy="599.5" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1048.9" cy="599.5" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1351.1" cy="556.4" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1351.1" cy="426.8" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1048.9" cy="340.5" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<circle cx="1048.9" cy="642.7" r="14.45" fill="#d5d9de" stroke="#444" stroke-width="1.4"/>
+<text x="1135.2" y="629.5" font-size="15" fill="#111" text-anchor="middle" font-weight="bold" >E</text>
+<text x="1092.0" y="580.5" font-size="15" fill="#111" text-anchor="middle" font-weight="bold" >B</text>
+<text x="1016.9" y="605.5" font-size="15" fill="#111" text-anchor="middle" font-weight="bold" >C</text>
+<circle cx="860.0" cy="470.0" r="132.6" fill="#3b4149" stroke="#222" stroke-width="2"/>
+<circle cx="860.0" cy="470.0" r="102" fill="#15181c" stroke="#000" stroke-width="2"/>
+<polyline points="860.0,414.8 826.0,414.8 826.0,444.0" fill="none" stroke="#c9ced6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="826.0,496.0 826.0,525.2 860.0,525.2" fill="none" stroke="#c9ced6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="814.0" y="442.0" width="24.0" height="56.0" rx="6" fill="#f0b98a" stroke="#a3541a" stroke-width="1.8" />
+<rect x="814.0" y="448.0" width="24.0" height="11.0" rx="0" fill="#111" stroke="#111" stroke-width="0" />
+<circle cx="860.0" cy="414.8" r="9" fill="#d5d9de" stroke="#444" stroke-width="1.6"/>
+<circle cx="860.0" cy="525.2" r="9" fill="#d5d9de" stroke="#444" stroke-width="1.6"/>
+<text x="880.0" y="421.8" font-size="22" fill="#fff" text-anchor="start" font-weight="bold" >+</text>
+<text x="880.0" y="532.2" font-size="22" fill="#fff" text-anchor="start" font-weight="bold" >−</text>
+<text x="866.0" y="475.0" font-size="15" fill="#ffd9b8" text-anchor="start" font-weight="bold" >D1</text>
+<text x="860.0" y="632.0" font-size="14" fill="#1c2329" text-anchor="middle" font-weight="bold" >LS1 (from behind)</text>
+<polyline points="1048.9,642.7 1008.9,642.7 890.0,585.2 860.0,525.2" fill="none" stroke="#b9a98a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="922.0" y="653.2" font-size="13" fill="#7d6c4c" text-anchor="middle" font-weight="normal" >white</text>
+<text x="922.0" y="669.2" font-size="13" fill="#7d6c4c" text-anchor="middle" font-weight="normal" >W19</text>
+<polyline points="860.0,414.8 860.0,280.0 860.0,265.0" fill="none" stroke="#d62222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="860.0" y="238.0" font-size="14" fill="#d62222" text-anchor="middle" font-weight="bold" >red, +5 V from the star (W18)</text>
+<text x="860.0" y="256.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >same end as the band of D1</text>
+<polyline points="1351.1,426.8 1400.0,426.8" fill="none" stroke="#00a5b5" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1410.0" y="431.8" font-size="14" fill="#00a5b5" text-anchor="start" font-weight="bold" >turquoise, from D19 (W15)</text>
+<polyline points="1351.1,556.4 1400.0,556.4" fill="none" stroke="#e83e9c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1410.0" y="561.4" font-size="14" fill="#e83e9c" text-anchor="start" font-weight="bold" >pink, from D23 (W16)</text>
+<polyline points="1048.9,340.5 1020.9,340.5 1020.9,265.0" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1012.9" y="185.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="bold" >black, GND from the star (W17)</text>
+<polyline points="1020.9,265.0 1020.9,190.0" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1200.0" y="768.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >Dark purple = base node (R1, R2, B of Q1). Large circles = heads of the 2 M2.5 screws: no wire under them.</text>
+<text x="1200.0" y="788.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >Button: use two diagonal pins, because the pins of the same pair are already joined inside.</text>
+<rect x="30.0" y="820.0" width="510.0" height="330.0" rx="10" fill="#fbfcfe" stroke="#c5cdd8" stroke-width="1.4" />
+<text x="50.0" y="852.0" font-size="18" fill="#1f3a6e" text-anchor="start" font-weight="bold" >C. Watch the orientation</text>
+<path d="M80,900 h90 v84 h-90 z" fill="#23272c" stroke="#000"/>
+<text x="125.0" y="938.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold" >BC337</text>
+<text x="125.0" y="958.0" font-size="11" fill="#ccd" text-anchor="middle" font-weight="normal" >flat face</text>
+<rect x="92.0" y="984.0" width="7.0" height="62.0" rx="0" fill="#c0c5cc" stroke="#666" stroke-width="1" />
+<text x="95.5" y="1068.0" font-size="18" fill="#1c2329" text-anchor="middle" font-weight="bold" >C</text>
+<rect x="120.0" y="984.0" width="7.0" height="62.0" rx="0" fill="#c0c5cc" stroke="#666" stroke-width="1" />
+<text x="123.5" y="1068.0" font-size="18" fill="#1c2329" text-anchor="middle" font-weight="bold" >B</text>
+<rect x="148.0" y="984.0" width="7.0" height="62.0" rx="0" fill="#c0c5cc" stroke="#666" stroke-width="1" />
+<text x="151.5" y="1068.0" font-size="18" fill="#1c2329" text-anchor="middle" font-weight="bold" >E</text>
+<text x="125.0" y="1096.0" font-size="12.5" fill="#444" text-anchor="middle" font-weight="normal" >flat face towards you,</text>
+<text x="125.0" y="1113.0" font-size="12.5" fill="#444" text-anchor="middle" font-weight="normal" >leads down: C, B, E</text>
+<text x="125.0" y="1132.0" font-size="12" fill="#444" text-anchor="middle" font-weight="normal" >(on the board it is turned: E, B, C)</text>
+<polyline points="270.0,944.0 500.0,944.0" fill="none" stroke="#a7adb5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="335.0" y="924.0" width="100.0" height="40.0" rx="8" fill="#f0b98a" stroke="#a3541a" stroke-width="1.8" />
+<rect x="345.0" y="924.0" width="16.0" height="40.0" rx="0" fill="#111" stroke="#111" stroke-width="0" />
+<text x="385.0" y="912.0" font-size="14" fill="#1c2329" text-anchor="middle" font-weight="bold" >1N4148</text>
+<text x="275.0" y="982.0" font-size="13.5" fill="#d62222" text-anchor="start" font-weight="bold" >band: +5 V</text>
+<text x="500.0" y="982.0" font-size="13.5" fill="#1c2329" text-anchor="end" font-weight="bold" >Q1</text>
+<text x="385.0" y="1025.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >If you fit it the wrong way round, at the first beep</text>
+<text x="385.0" y="1043.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >the 5 V go through D1 and Q1, almost a short.</text>
+<text x="385.0" y="1072.0" font-size="13" fill="#444" text-anchor="middle" font-weight="normal" >Bend the leads at least 2 mm from the glass.</text>
+<rect x="560.0" y="820.0" width="620.0" height="330.0" rx="10" fill="#fbfcfe" stroke="#c5cdd8" stroke-width="1.4" />
+<text x="580.0" y="852.0" font-size="18" fill="#1f3a6e" text-anchor="start" font-weight="bold" >D. From the side: how much room there is</text>
+<rect x="610.0" y="902.0" width="27.0" height="216.0" rx="0" fill="#5b636d" stroke="#222" stroke-width="1.6" />
+<rect x="637.0" y="910.0" width="54.0" height="18.0" rx="0" fill="#7a828c" stroke="#222" stroke-width="1.6" />
+<rect x="637.0" y="1092.0" width="54.0" height="18.0" rx="0" fill="#7a828c" stroke="#222" stroke-width="1.6" />
+<rect x="691.0" y="902.0" width="14.4" height="216.0" rx="0" fill="#e9dcb8" stroke="#8a6d3b" stroke-width="1.6" />
+<rect x="655.0" y="970.0" width="36.0" height="80.0" rx="0" fill="#3b4149" stroke="#111" stroke-width="1.6" />
+<rect x="596.5" y="972.0" width="58.5" height="76.0" rx="0" fill="#ff9d3c" stroke="#a35a00" stroke-width="1.4" />
+<rect x="657.7" y="1058.0" width="33.3" height="32.0" rx="0" fill="#23272c" stroke="#000" stroke-width="1.6" />
+<rect x="670.3" y="934.0" width="20.7" height="32.0" rx="0" fill="#e9cf96" stroke="#7a5a20" stroke-width="1.6" />
+<rect x="705.4" y="904.0" width="18.0" height="32.0" rx="0" fill="#4a4f55" stroke="#222" stroke-width="1.6" />
+<rect x="705.4" y="1084.0" width="18.0" height="32.0" rx="0" fill="#4a4f55" stroke="#222" stroke-width="1.6" />
+<text x="623.5" y="1138.0" font-size="12" fill="#1c2329" text-anchor="middle" font-weight="normal" >panel</text>
+<text x="700.0" y="1138.0" font-size="12" fill="#1c2329" text-anchor="middle" font-weight="normal" >board</text>
+<text x="763.0" y="898.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >Behind the panel there are 6 mm to the board:</text>
+<text x="763.0" y="921.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >the resistors take 2.3 and Q1 lying down 3.7.</text>
+<text x="763.0" y="944.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >Standing up (7 mm and more) Q1 does not fit: lay it</text>
+<text x="763.0" y="967.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >down with the flat face showing.</text>
+<text x="763.0" y="990.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >On the back, where the bridges are, 8 mm are left:</text>
+<text x="763.0" y="1013.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >trim the leads to 2 mm and bring the wires out flat.</text>
+<text x="763.0" y="1036.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >At the top and bottom edges under 2 mm: no wires.</text>
+<text x="763.0" y="1059.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >Orange = square cap: it is needed, without it the key</text>
+<text x="763.0" y="1082.0" font-size="13.5" fill="#333" text-anchor="start" font-weight="normal" >sits below the panel. With it, it sticks out about 1.5 mm.</text>
+<rect x="1200.0" y="820.0" width="490.0" height="330.0" rx="10" fill="#fdeee4" stroke="#c2410c" stroke-width="2" />
+<text x="1220.0" y="854.0" font-size="18" fill="#c2410c" text-anchor="start" font-weight="bold" >E. Never straight to the pin</text>
+<text x="1220.0" y="888.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >A piezo buzzer can be wired to a pin.</text>
+<text x="1220.0" y="915.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >This one cannot: it needs the transistor.</text>
+<text x="1220.0" y="942.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >The 12085 is magnetic, with a 42 Ω coil:</text>
+<text x="1220.0" y="969.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >3.3 V / 42 Ω = 78 mA, twice the 40 mA maximum</text>
+<text x="1220.0" y="996.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >of a pin. The pin fails, at once or over time.</text>
+<text x="1220.0" y="1023.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >With Q1 the pin supplies (3.3 − 0.7) V / 1 kΩ = 2.6 mA.</text>
+<text x="1220.0" y="1050.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >The logic is the same (HIGH = current in the buzzer):</text>
+<text x="1220.0" y="1077.0" font-size="14.5" fill="#1c2329" text-anchor="start" font-weight="normal" >the firmware stays as it is.</text>
+<text x="40.0" y="1190.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="bold" >Soldering order</text>
+<text x="40.0" y="1214.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="normal" >1. Cut the board to 20 x 32 mm (8 x 11 usable holes) and drill two 2.9 mm holes on the centre line, 12 mm above and below the centre. Try it on the panel posts before soldering.</text>
+<text x="40.0" y="1238.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="normal" >2. Solder SW1 in the centre, then R1 (horizontal, below the button), R2 (vertical, at the side) and Q1 lying down in the corner. All flat against the board.</text>
+<text x="40.0" y="1262.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="normal" >3. Make the bridges on the back with insulated wire or trimmed leads, following the colours in B. Check with the meter that the base does not touch E and C.</text>
+<text x="40.0" y="1286.0" font-size="14" fill="#1c2329" text-anchor="start" font-weight="normal" >4. Solder D1 onto the pins of LS1, then the wires. The + and − of a passive buzzer do not change the sound: follow the drawing anyway, so that the band of D1 ends up on the red wire.</text>
+</svg>
