@@ -96,6 +96,8 @@ There are 51 files for 113 parts: 22 files for scanner and backdrop, 29 for the 
 
 The scanner alone needs about **1091 g and 40 hours**, everything together about **3.7 kg and 147 hours**. Weights and times are calculated by the slicer.
 
+Ready projects for the Anycubic Kobra 3 Max (Anycubic Slicer Next) are in [`3mf/`](3mf): [scanner](3mf/scanner_kobra3max.3mf), [backdrop](3mf/backdrop_kobra3max.3mf), [phone stand](3mf/phone_stand_kobra3max.3mf) and [two-colour marker ring](3mf/marker_ring_two_colours.3mf). Quantities, walls, infill and brims are already set, with one filament per plate (two for the ring).
+
 - 0.2 mm layers, 0.4 mm nozzle, 3 walls, 15 % infill for the normal parts
 - **no print supports**: every file is already oriented
 - **stronger gears**: ring gear with 4 walls and 40 %, pinion with 4 walls and 60 %
@@ -286,7 +288,7 @@ Computing times, measured with **48 computer-generated photos**, not with real o
 |---|---|
 | `stl/` | parts sorted by part, colour and material, with a table of all the parts |
 | `step/` | the same parts in STEP, `assembly.step` and `phone_stand_assembly.step` |
-| `3mf/` | two-colour marker ring |
+| `3mf/` | print projects for the Kobra 3 Max and two-colour marker ring |
 | `source/` | parametric CadQuery source of scanner, backdrop and phone stand |
 | `firmware/` | Arduino sketch for the ESP32 |
 | `software/` | PC program for Windows |
@@ -295,7 +297,7 @@ Computing times, measured with **48 computer-generated photos**, not with real o
 | `video/` | 3D animation |
 | `downloads/` | zip packages and a preview STL with all the parts |
 
-Last modified: 27/12/2026
+Last modified: 28/12/2026
 
 ## License
 
