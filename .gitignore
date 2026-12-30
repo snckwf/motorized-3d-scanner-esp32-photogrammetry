@@ -1,8 +1,0 @@
-secrets.h
-*.bin
-*.elf
-*.map
-build/
-__pycache__/
-Thumbs.db
-desktop.ini
